@@ -1,4 +1,5 @@
 mountpoints:
-  /: https://<YOUR-AEM-AUTHOR-HOST>/bin/franklin.delivery/mandgcloud/digital-experience-platform/main
-  type: "markup"
-    suffix: ".html"
+  /:
+    url: https://author-p160157-e1740857.adobeaemcloud.com/bin/franklin.delivery/NightProtocoll/edge-delivery-showcase/main
+    type: markup
+    suffix: .html
